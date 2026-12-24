@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24 09:14:32",
+ "updated_at": "2026-12-24 09:21:02",
  "updated_date": "2026-12-24",
  "platform_meta": {
   "tencent": {
@@ -56,7 +56,7 @@
      "desc": "",
      "tags": [],
      "url": "https://v.qq.com/x/search/?q=%E5%93%88%E5%88%A9%C2%B7%E6%B3%A2%E7%89%B9%E4%B8%8E%E9%AD%94%E6%B3%95%E7%9F%B3",
-     "delta": 6,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "baike_url": "https://baike.baidu.com/item/%E5%93%88%E5%88%A9%C2%B7%E6%B3%A2%E7%89%B9%E4%B8%8E%E9%AD%94%E6%B3%95%E7%9F%B3"
@@ -71,7 +71,7 @@
       "年代"
      ],
      "url": "https://v.qq.com/x/search/?q=%E4%B8%BB%E8%A7%92",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "张嘉益 刘浩存 秦海璐 窦骁",
@@ -91,7 +91,7 @@
       "爱情"
      ],
      "url": "https://v.qq.com/x/search/?q=%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
-     "delta": -2,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "谭松韵 刘学义 李梦 郑合惠子",
@@ -110,7 +110,7 @@
       "剧情"
      ],
      "url": "https://v.qq.com/x/search/?q=%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB",
-     "delta": -2,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "唐嫣 俞飞鸿 朱珠 张歆艺",
@@ -130,7 +130,7 @@
       "剧情"
      ],
      "url": "https://v.qq.com/x/search/?q=%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C",
-     "delta": 3,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "张若昀 胡军 李庚希 刘端端",
@@ -146,7 +146,7 @@
      "desc": "",
      "tags": [],
      "url": "https://v.qq.com/x/search/?q=%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C%E7%AC%AC%E4%BA%8C%E5%AD%A3",
-     "delta": -1,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "baike_url": "https://baike.baidu.com/item/%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C%E7%AC%AC%E4%BA%8C%E5%AD%A3"
@@ -161,7 +161,7 @@
       "偶像"
      ],
      "url": "https://v.qq.com/x/search/?q=%E9%AA%84%E9%98%B3%E4%BC%BC%E6%88%91",
-     "delta": -3,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "宋威龙 赵今麦 林依轮 赖伟明",
@@ -177,7 +177,7 @@
      "desc": "",
      "tags": [],
      "url": "https://v.qq.com/x/search/?q=%E9%80%90%E7%8E%89",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "张凌赫 田曦薇 任豪 孔雪儿",
@@ -193,7 +193,7 @@
      "desc": "",
      "tags": [],
      "url": "https://v.qq.com/x/search/?q=%E9%93%81%E8%AF%81",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "baike_url": "https://baike.baidu.com/item/%E9%93%81%E8%AF%81"
@@ -209,7 +209,7 @@
       "古装"
      ],
      "url": "https://v.qq.com/x/search/?q=%E5%BA%86%E4%BD%99%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "张若昀 李沁 陈道明 吴刚",
@@ -225,7 +225,7 @@
      "desc": "",
      "tags": [],
      "url": "https://v.qq.com/x/search/?q=%E6%98%8E%E6%97%A5%E4%B9%90%E5%9B%AD",
-     "delta": 19,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "baike_url": "https://baike.baidu.com/item/%E6%98%8E%E6%97%A5%E4%B9%90%E5%9B%AD"
@@ -241,7 +241,7 @@
       "剧情"
      ],
      "url": "https://v.qq.com/x/search/?q=%E5%B0%9A%E5%85%AC%E4%B8%BB",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "孟子义 李昀锐 吴汉坤 全伊伦",
@@ -260,7 +260,7 @@
       "古装"
      ],
      "url": "https://v.qq.com/x/search/?q=%E6%9F%B3%E8%88%9F%E8%AE%B0",
-     "delta": 2,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "张晚意 王楚然 刘令姿 常华森",
@@ -276,7 +276,7 @@
      "desc": "",
      "tags": [],
      "url": "https://v.qq.com/x/search/?q=%E5%A5%B9%E4%BB%AC%E7%9A%84%E7%BD%AA%E5%90%8D",
-     "delta": -2,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "baike_url": "https://baike.baidu.com/item/%E5%A5%B9%E4%BB%AC%E7%9A%84%E7%BD%AA%E5%90%8D"
@@ -292,7 +292,7 @@
       "剧情"
      ],
      "url": "https://v.qq.com/x/search/?q=%E8%B5%B0%E9%A9%AC%E4%B8%8A%E4%BB%BB",
-     "delta": -1,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "赵本山 王小利 蒋依杉 葛珊珊",
@@ -312,7 +312,7 @@
       "古装"
      ],
      "url": "https://v.qq.com/x/search/?q=%E5%BA%86%E4%BD%99%E5%B9%B4",
-     "delta": 2,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "张若昀 李沁 陈道明 吴刚",
@@ -328,7 +328,7 @@
      "desc": "",
      "tags": [],
      "url": "https://v.qq.com/x/search/?q=%E4%BC%9F%E5%A4%A7%E7%9A%84%E9%95%BF%E5%BE%81",
-     "delta": 2,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "于和伟 王劲松 朱刚日尧 何政军",
@@ -344,7 +344,7 @@
      "desc": "",
      "tags": [],
      "url": "https://v.qq.com/x/search/?q=%E9%99%B7%E5%85%A5%E6%88%91%E4%BB%AC%E7%9A%84%E7%83%AD%E6%81%8B",
-     "delta": 4,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "baike_url": "https://baike.baidu.com/item/%E9%99%B7%E5%85%A5%E6%88%91%E4%BB%AC%E7%9A%84%E7%83%AD%E6%81%8B"
@@ -360,7 +360,7 @@
       "喜剧"
      ],
      "url": "https://v.qq.com/x/search/?q=%E4%BA%AC%E5%9F%8E%E5%A5%87%E6%8E%A2",
-     "delta": -2,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "马思超 翟子路 于欣禾 春夏",
@@ -418,7 +418,7 @@
       "爱情"
      ],
      "url": "https://v.qq.com/x/search/?q=%E5%80%BC%E5%BE%97%E7%88%B1",
-     "delta": 24,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "王安宇 王玉雯 赵佳丽 黄子琪",
@@ -434,7 +434,7 @@
      "desc": "",
      "tags": [],
      "url": "https://v.qq.com/x/search/?q=%E7%88%B1%E6%83%85%E5%85%AC%E5%AF%933",
-     "delta": 2,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "娄艺潇 陈赫 邓家佳 王传君",
@@ -470,7 +470,7 @@
       "古装"
      ],
      "url": "https://v.qq.com/x/search/?q=%E6%8A%98%E8%85%B0",
-     "delta": 2,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "宋祖儿 刘宇宁 宣璐 刘端端",
@@ -510,7 +510,7 @@
       "剧情"
      ],
      "url": "https://v.qq.com/x/search/?q=%E5%BC%80%E7%AB%AF",
-     "delta": 13,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "白敬亭 赵今麦 刘奕君 刘涛",
@@ -526,7 +526,7 @@
      "desc": "",
      "tags": [],
      "url": "https://v.qq.com/x/search/?q=%E5%BA%86%E4%BD%99%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "baike_url": "https://baike.baidu.com/item/%E5%BA%86%E4%BD%99%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3"
@@ -538,7 +538,7 @@
      "desc": "",
      "tags": [],
      "url": "https://v.qq.com/x/search/?q=%E6%9C%88%E5%8D%87%E6%B2%A7%E6%B5%B7",
-     "delta": -1,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "baike_url": "https://baike.baidu.com/item/%E6%9C%88%E5%8D%87%E6%B2%A7%E6%B5%B7"
@@ -554,7 +554,7 @@
       "古装"
      ],
      "url": "https://v.qq.com/x/search/?q=%E7%99%BE%E8%8A%B1%E6%9D%80",
-     "delta": 2,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "孟子义 何与",
@@ -572,7 +572,7 @@
      "url": "https://v.qq.com/x/search/?q=%E4%B8%9C%E9%99%A2",
      "delta": 0,
      "heat": null,
-     "is_new": true,
+     "is_new": false,
      "baike_url": "https://baike.baidu.com/item/%E4%B8%9C%E9%99%A2"
     },
     {
@@ -582,7 +582,7 @@
      "desc": "",
      "tags": [],
      "url": "https://v.qq.com/x/search/?q=%E5%8D%81%E6%97%A5%E7%BB%88%E7%84%89",
-     "delta": -9,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "baike_url": "https://baike.baidu.com/item/%E5%8D%81%E6%97%A5%E7%BB%88%E7%84%89"
@@ -598,7 +598,7 @@
       "年代"
      ],
      "url": "https://v.qq.com/x/search/?q=%E7%BA%AF%E7%9C%9F%E5%B9%B4%E4%BB%A3%E7%9A%84%E7%88%B1%E6%83%85",
-     "delta": -2,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "陈飞宇 孙千 郭晓婷 王天辰",
@@ -618,7 +618,7 @@
       "仙侠"
      ],
      "url": "https://v.qq.com/x/search/?q=%E9%99%88%E6%83%85%E4%BB%A4",
-     "delta": 4,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "肖战 王一博",
@@ -674,7 +674,7 @@
      "desc": "",
      "tags": [],
      "url": "https://v.qq.com/x/search/?q=%E6%96%B0%E4%B8%89%E5%9B%BD",
-     "delta": -3,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "baike_url": "https://baike.baidu.com/item/%E6%96%B0%E4%B8%89%E5%9B%BD"
@@ -690,7 +690,7 @@
       "古装"
      ],
      "url": "https://v.qq.com/x/search/?q=%E4%B9%9D%E9%87%8D%E7%B4%AB",
-     "delta": -1,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "孟子义",
@@ -728,7 +728,7 @@
      "url": "https://v.qq.com/x/search/?q=%E6%88%91%E4%BB%AC%E7%9A%84%E6%96%B0%E6%97%B6%E4%BB%A3",
      "delta": 0,
      "heat": null,
-     "is_new": true,
+     "is_new": false,
      "cast": "谭松韵 白敬亭 王珞丹 吴倩",
      "director": "刘海波",
      "premiere": "2021-06-16",
@@ -758,7 +758,7 @@
      "desc": "",
      "tags": [],
      "url": "https://v.qq.com/x/search/?q=%E8%92%B8%E8%92%B8%E6%97%A5%E4%B8%8A",
-     "delta": 2,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "王皓 高叶 韩东君 王丽娜",
@@ -773,7 +773,7 @@
      "desc": "",
      "tags": [],
      "url": "https://v.qq.com/x/search/?q=%E9%A3%8E%E7%94%9F%E6%B0%B4%E8%B5%B7",
-     "delta": 5,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "韩东君 傅菁",
@@ -795,7 +795,7 @@
      "url": "https://v.qq.com/x/search/?q=%E6%BC%AB%E9%95%BF%E7%9A%84%E5%AD%A3%E8%8A%82",
      "delta": 0,
      "heat": null,
-     "is_new": true,
+     "is_new": false,
      "cast": "范伟 秦昊 陈明昊 李庚希",
      "director": "辛爽",
      "premiere": "2023-04-22",
@@ -813,7 +813,7 @@
       "古装"
      ],
      "url": "https://v.qq.com/x/search/?q=%E8%8A%B1%E5%BC%80%E9%94%A6%E7%BB%A3",
-     "delta": -2,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "丁禹兮 邓恩熙 温峥嵘 范诗然",
@@ -833,7 +833,7 @@
       "当代"
      ],
      "url": "https://v.qq.com/x/search/?q=%E7%8E%AB%E7%91%B0%E7%9A%84%E6%95%85%E4%BA%8B",
-     "delta": -1,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "刘亦菲 佟大为",
@@ -871,7 +871,7 @@
      "url": "https://v.qq.com/x/search/?q=%E6%B0%B8%E5%A4%9C%E6%98%9F%E6%B2%B3",
      "delta": 0,
      "heat": null,
-     "is_new": true,
+     "is_new": false,
      "cast": "虞书欣",
      "director": "赵一龙",
      "premiere": "2024-11-01",
@@ -887,7 +887,7 @@
      "url": "https://v.qq.com/x/search/?q=%E4%BD%B3%E5%81%B6%E5%A4%A9%E6%88%90",
      "delta": 0,
      "heat": null,
-     "is_new": true,
+     "is_new": false,
      "cast": "任嘉伦 王鹤润 张凯莹 王以纶",
      "director": "郭虎",
      "premiere": "2026-04-25",
@@ -996,15 +996,15 @@
      "baike_url": "https://baike.baidu.com/item/%E4%B8%89%E7%BA%BF%E8%B0%9C%E5%9B%9E"
     },
     {
-     "title": "吴邪私家笔记2",
-     "cover": "",
+     "title": "龙骨焚箱",
+     "cover": "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc00200ctlfur91782296458750/0?imageMogr2/thumbnail/400x",
      "release": "敬请期待",
      "release_ts": null,
-     "desc": "出发!吴邪老痒探秘秦岭",
+     "desc": "景甜张彬彬二搭赴秘境",
      "cast": "",
-     "book": "81.4万人预约",
-     "url": "https://v.qq.com/x/search/?q=%E5%90%B4%E9%82%AA%E7%A7%81%E5%AE%B6%E7%AC%94%E8%AE%B02",
-     "baike_url": "https://baike.baidu.com/item/%E5%90%B4%E9%82%AA%E7%A7%81%E5%AE%B6%E7%AC%94%E8%AE%B02"
+     "book": "85.0万人预约",
+     "url": "https://v.qq.com/x/search/?q=%E9%BE%99%E9%AA%A8%E7%84%9A%E7%AE%B1",
+     "baike_url": "https://baike.baidu.com/item/%E9%BE%99%E9%AA%A8%E7%84%9A%E7%AE%B1"
     },
     {
      "title": "千里江山图",
@@ -1040,8 +1040,19 @@
      "baike_url": "https://baike.baidu.com/item/%E5%93%88%E5%88%A9%C2%B7%E6%B3%A2%E7%89%B9%E4%B8%8E%E9%AD%94%E6%B3%95%E7%9F%B3"
     },
     {
-     "title": "刑警时刻之风华正茂",
+     "title": "小城春色",
      "cover": "",
+     "release": "敬请期待",
+     "release_ts": null,
+     "desc": "钓系拽姐恋上“老实人”",
+     "cast": "",
+     "book": "46.2万人预约",
+     "url": "https://v.qq.com/x/search/?q=%E5%B0%8F%E5%9F%8E%E6%98%A5%E8%89%B2",
+     "baike_url": "https://baike.baidu.com/item/%E5%B0%8F%E5%9F%8E%E6%98%A5%E8%89%B2"
+    },
+    {
+     "title": "刑警时刻之风华正茂",
+     "cover": "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc0020042469p41782199513079/0?imageMogr2/thumbnail/400x",
      "release": "敬请期待",
      "release_ts": null,
      "desc": "白敬亭挥洒青春探求正义",
@@ -1095,17 +1106,6 @@
      "baike_url": "https://baike.baidu.com/item/%E5%87%A4%E8%88%9E%E4%B9%9D%E5%A4%A9"
     },
     {
-     "title": "闪耀如她",
-     "cover": "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc0020088iobta1782279689923/0?imageMogr2/thumbnail/400x",
-     "release": "敬请期待",
-     "release_ts": null,
-     "desc": "原班人马！王阳秦岚重逢博弈",
-     "cast": "",
-     "book": "28.2万人预约",
-     "url": "https://v.qq.com/x/search/?q=%E9%97%AA%E8%80%80%E5%A6%82%E5%A5%B9",
-     "baike_url": "https://baike.baidu.com/item/%E9%97%AA%E8%80%80%E5%A6%82%E5%A5%B9"
-    },
-    {
      "title": "魂判九川",
      "cover": "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc00200okka3291773056822737/0?imageMogr2/thumbnail/400x",
      "release": "敬请期待",
@@ -1115,6 +1115,17 @@
      "book": "27.4万人预约",
      "url": "https://v.qq.com/x/search/?q=%E9%AD%82%E5%88%A4%E4%B9%9D%E5%B7%9D",
      "baike_url": "https://baike.baidu.com/item/%E9%AD%82%E5%88%A4%E4%B9%9D%E5%B7%9D"
+    },
+    {
+     "title": "三体·黑暗森林",
+     "cover": "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc00200gq865do1750406431464/0?imageMogr2/thumbnail/400x",
+     "release": "敬请期待",
+     "release_ts": null,
+     "desc": "中国科幻IP再续巅峰",
+     "cast": "",
+     "book": "24.9万人预约",
+     "url": "https://v.qq.com/x/search/?q=%E4%B8%89%E4%BD%93%C2%B7%E9%BB%91%E6%9A%97%E6%A3%AE%E6%9E%97",
+     "baike_url": "https://baike.baidu.com/item/%E4%B8%89%E4%BD%93%C2%B7%E9%BB%91%E6%9A%97%E6%A3%AE%E6%9E%97"
     },
     {
      "title": "不让江山",
@@ -1139,8 +1150,19 @@
      "baike_url": "https://baike.baidu.com/item/%E8%B5%A2%E9%A3%8E"
     },
     {
+     "title": "万古最强宗",
+     "cover": "",
+     "release": "敬请期待",
+     "release_ts": null,
+     "desc": "彭昱畅组最强宗门颠覆乾坤",
+     "cast": "",
+     "book": "22.4万人预约",
+     "url": "https://v.qq.com/x/search/?q=%E4%B8%87%E5%8F%A4%E6%9C%80%E5%BC%BA%E5%AE%97",
+     "baike_url": "https://baike.baidu.com/item/%E4%B8%87%E5%8F%A4%E6%9C%80%E5%BC%BA%E5%AE%97"
+    },
+    {
      "title": "四十七",
-     "cover": "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc0020008aoz9e1749088485824/0?imageMogr2/thumbnail/400x",
+     "cover": "",
      "release": "敬请期待",
      "release_ts": null,
      "desc": "张康乐周洁琼迷局探真",
@@ -1148,17 +1170,6 @@
      "book": "22.4万人预约",
      "url": "https://v.qq.com/x/search/?q=%E5%9B%9B%E5%8D%81%E4%B8%83",
      "baike_url": "https://baike.baidu.com/item/%E5%9B%9B%E5%8D%81%E4%B8%83"
-    },
-    {
-     "title": "我的女孩",
-     "cover": "",
-     "release": "敬请期待",
-     "release_ts": null,
-     "desc": "邢昭林邢菲演绎别样爱情",
-     "cast": "",
-     "book": "21.4万人预约",
-     "url": "https://v.qq.com/x/search/?q=%E6%88%91%E7%9A%84%E5%A5%B3%E5%AD%A9",
-     "baike_url": "https://baike.baidu.com/item/%E6%88%91%E7%9A%84%E5%A5%B3%E5%AD%A9"
     },
     {
      "title": "江山大同",
@@ -1183,15 +1194,15 @@
      "baike_url": "https://baike.baidu.com/item/%E7%AD%89%E9%A3%8E%E7%83%AD%E5%90%BB%E4%BD%A0"
     },
     {
-     "title": "红舞鞋",
-     "cover": "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc002003utanpt1782289026845/0?imageMogr2/thumbnail/400x",
+     "title": "异人之下之血战！唐门",
+     "cover": "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc002002z9xwnp1750133154612/0?imageMogr2/thumbnail/400x",
      "release": "敬请期待",
      "release_ts": null,
-     "desc": "一代年轻人的滚烫青春",
+     "desc": "唐门传奇寻三十六贼秘闻",
      "cast": "",
-     "book": "18.4万人预约",
-     "url": "https://v.qq.com/x/search/?q=%E7%BA%A2%E8%88%9E%E9%9E%8B",
-     "baike_url": "https://baike.baidu.com/item/%E7%BA%A2%E8%88%9E%E9%9E%8B"
+     "book": "20.6万人预约",
+     "url": "https://v.qq.com/x/search/?q=%E5%BC%82%E4%BA%BA%E4%B9%8B%E4%B8%8B%E4%B9%8B%E8%A1%80%E6%88%98%EF%BC%81%E5%94%90%E9%97%A8",
+     "baike_url": "https://baike.baidu.com/item/%E5%BC%82%E4%BA%BA%E4%B9%8B%E4%B8%8B%E4%B9%8B%E8%A1%80%E6%88%98%EF%BC%81%E5%94%90%E9%97%A8"
     },
     {
      "title": "错世录",
@@ -1206,7 +1217,7 @@
     },
     {
      "title": "春禾之上",
-     "cover": "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc00200c7hr8sq1782289691566/0?imageMogr2/thumbnail/400x",
+     "cover": "",
      "release": "敬请期待",
      "release_ts": null,
      "desc": "守护未成年人成长",
@@ -1227,6 +1238,17 @@
      "baike_url": "https://baike.baidu.com/item/%E7%BA%A2%E6%8E%8C"
     },
     {
+     "title": "疯狂的黑鱼",
+     "cover": "",
+     "release": "敬请期待",
+     "release_ts": null,
+     "desc": "沙溢魏翔先疯为敬",
+     "cast": "",
+     "book": "14.4万人预约",
+     "url": "https://v.qq.com/x/search/?q=%E7%96%AF%E7%8B%82%E7%9A%84%E9%BB%91%E9%B1%BC",
+     "baike_url": "https://baike.baidu.com/item/%E7%96%AF%E7%8B%82%E7%9A%84%E9%BB%91%E9%B1%BC"
+    },
+    {
      "title": "芳名三九",
      "cover": "",
      "release": "1月 1日",
@@ -1239,7 +1261,7 @@
     },
     {
      "title": "检察官与少年",
-     "cover": "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc00200hsqh5my1752133574690/0?imageMogr2/thumbnail/400x",
+     "cover": "",
      "release": "敬请期待",
      "release_ts": null,
      "desc": "张小斐挽救迷途少年",
@@ -1247,28 +1269,6 @@
      "book": "12.7万人预约",
      "url": "https://v.qq.com/x/search/?q=%E6%A3%80%E5%AF%9F%E5%AE%98%E4%B8%8E%E5%B0%91%E5%B9%B4",
      "baike_url": "https://baike.baidu.com/item/%E6%A3%80%E5%AF%9F%E5%AE%98%E4%B8%8E%E5%B0%91%E5%B9%B4"
-    },
-    {
-     "title": "三体：大史",
-     "cover": "",
-     "release": "敬请期待",
-     "release_ts": null,
-     "desc": "原班人马再现科幻精品",
-     "cast": "",
-     "book": "11.7万人预约",
-     "url": "https://v.qq.com/x/search/?q=%E4%B8%89%E4%BD%93%EF%BC%9A%E5%A4%A7%E5%8F%B2",
-     "baike_url": "https://baike.baidu.com/item/%E4%B8%89%E4%BD%93%EF%BC%9A%E5%A4%A7%E5%8F%B2"
-    },
-    {
-     "title": "原地逃离",
-     "cover": "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc00200o5hfmr11782188657776/0?imageMogr2/thumbnail/400x",
-     "release": "敬请期待",
-     "release_ts": null,
-     "desc": "孙俪身陷绑架悬案",
-     "cast": "",
-     "book": "11.6万人预约",
-     "url": "https://v.qq.com/x/search/?q=%E5%8E%9F%E5%9C%B0%E9%80%83%E7%A6%BB",
-     "baike_url": "https://baike.baidu.com/item/%E5%8E%9F%E5%9C%B0%E9%80%83%E7%A6%BB"
     },
     {
      "title": "慕先生，请按小说来",
@@ -1283,7 +1283,7 @@
     },
     {
      "title": "战争和人",
-     "cover": "",
+     "cover": "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc00200eyn3plo1774425618008/0?imageMogr2/thumbnail/400x",
      "release": "敬请期待",
      "release_ts": null,
      "desc": "全景式战争史诗",
@@ -1302,17 +1302,6 @@
      "book": "7.6万人预约",
      "url": "https://v.qq.com/x/search/?q=%E9%87%8D%E5%BA%86%E5%8F%B7",
      "baike_url": "https://baike.baidu.com/item/%E9%87%8D%E5%BA%86%E5%8F%B7"
-    },
-    {
-     "title": "遮天",
-     "cover": "",
-     "release": "敬请期待",
-     "release_ts": null,
-     "desc": "尹正祝绪丹逆天冒险",
-     "cast": "",
-     "book": "7.5万人预约",
-     "url": "https://v.qq.com/x/search/?q=%E9%81%AE%E5%A4%A9",
-     "baike_url": "https://baike.baidu.com/item/%E9%81%AE%E5%A4%A9"
     },
     {
      "title": "第二十八年春",
@@ -1337,6 +1326,17 @@
      "baike_url": "https://baike.baidu.com/item/%E7%BE%A4%E6%98%9F"
     },
     {
+     "title": "人间清醒",
+     "cover": "",
+     "release": "敬请期待",
+     "release_ts": null,
+     "desc": "廖凡倪妮大城市小日子",
+     "cast": "",
+     "book": "5.9万人预约",
+     "url": "https://v.qq.com/x/search/?q=%E4%BA%BA%E9%97%B4%E6%B8%85%E9%86%92",
+     "baike_url": "https://baike.baidu.com/item/%E4%BA%BA%E9%97%B4%E6%B8%85%E9%86%92"
+    },
+    {
      "title": "帝心难藏",
      "cover": "https://tv.puui.qpic.cn/tv/0/mz_tv_image_frontend_1f6d55-1_322434240_1797918628580638_pic_540x304/0?imageMogr2/thumbnail/400x",
      "release": "今天 12:00",
@@ -1359,17 +1359,6 @@
      "baike_url": "https://baike.baidu.com/item/%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%EF%BC%9A%E5%8A%A0%E6%B2%B9%E7%89%B9%E7%A7%8D%E5%85%B5%EF%BC%81"
     },
     {
-     "title": "风华背后[粤语版]",
-     "cover": "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc00200tkncsdh1782279274253/0?imageMogr2/thumbnail/400x",
-     "release": "敬请期待",
-     "release_ts": null,
-     "desc": "蔡少芬朱茵港式豪门",
-     "cast": "",
-     "book": "3.3万人预约",
-     "url": "https://v.qq.com/x/search/?q=%E9%A3%8E%E5%8D%8E%E8%83%8C%E5%90%8E%5B%E7%B2%A4%E8%AF%AD%E7%89%88%5D",
-     "baike_url": "https://baike.baidu.com/item/%E9%A3%8E%E5%8D%8E%E8%83%8C%E5%90%8E%5B%E7%B2%A4%E8%AF%AD%E7%89%88%5D"
-    },
-    {
      "title": "亲吻的敌人",
      "cover": "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc00200dfxkyd21796782726705/0?imageMogr2/thumbnail/400x",
      "release": "敬请期待",
@@ -1379,6 +1368,17 @@
      "book": "2.6万人预约",
      "url": "https://v.qq.com/x/search/?q=%E4%BA%B2%E5%90%BB%E7%9A%84%E6%95%8C%E4%BA%BA",
      "baike_url": "https://baike.baidu.com/item/%E4%BA%B2%E5%90%BB%E7%9A%84%E6%95%8C%E4%BA%BA"
+    },
+    {
+     "title": "九重天",
+     "cover": "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc00200z8py9m21761301564429/0?imageMogr2/thumbnail/400x",
+     "release": "敬请期待",
+     "release_ts": null,
+     "desc": "徐兵新作诉九段悲欢事",
+     "cast": "",
+     "book": "2.3万人预约",
+     "url": "https://v.qq.com/x/search/?q=%E4%B9%9D%E9%87%8D%E5%A4%A9",
+     "baike_url": "https://baike.baidu.com/item/%E4%B9%9D%E9%87%8D%E5%A4%A9"
     },
     {
      "title": "漂洋过海来送你",
@@ -1392,17 +1392,6 @@
      "baike_url": "https://baike.baidu.com/item/%E6%BC%82%E6%B4%8B%E8%BF%87%E6%B5%B7%E6%9D%A5%E9%80%81%E4%BD%A0"
     },
     {
-     "title": "九重天",
-     "cover": "",
-     "release": "敬请期待",
-     "release_ts": null,
-     "desc": "徐兵新作诉九段悲欢事",
-     "cast": "",
-     "book": "2.3万人预约",
-     "url": "https://v.qq.com/x/search/?q=%E4%B9%9D%E9%87%8D%E5%A4%A9",
-     "baike_url": "https://baike.baidu.com/item/%E4%B9%9D%E9%87%8D%E5%A4%A9"
-    },
-    {
      "title": "35而已",
      "cover": "",
      "release": "敬请期待",
@@ -1414,8 +1403,19 @@
      "baike_url": "https://baike.baidu.com/item/35%E8%80%8C%E5%B7%B2"
     },
     {
-     "title": "变局",
+     "title": "大路朝东",
      "cover": "",
+     "release": "敬请期待",
+     "release_ts": null,
+     "desc": "正义抉择！胡军揭反腐黑幕",
+     "cast": "",
+     "book": "1.9万人预约",
+     "url": "https://v.qq.com/x/search/?q=%E5%A4%A7%E8%B7%AF%E6%9C%9D%E4%B8%9C",
+     "baike_url": "https://baike.baidu.com/item/%E5%A4%A7%E8%B7%AF%E6%9C%9D%E4%B8%9C"
+    },
+    {
+     "title": "变局",
+     "cover": "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc00200yre2wvr1782299355321/0?imageMogr2/thumbnail/400x",
      "release": "敬请期待",
      "release_ts": null,
      "desc": "张丰毅徐艺真上演强强对决",
@@ -1439,7 +1439,7 @@
      ],
      "url": "http://www.iqiyi.com/a_1if5dqx9ksd.html",
      "delta": 0,
-     "heat": 8079,
+     "heat": 8090,
      "cast": "张云龙 虞书欣",
      "episodes": "全24集",
      "updated_on": "",
@@ -1459,7 +1459,7 @@
      ],
      "url": "http://www.iqiyi.com/a_t1jiv84oxx.html",
      "delta": 0,
-     "heat": 7977,
+     "heat": 7991,
      "cast": "王阳 孙千",
      "episodes": "全30集",
      "updated_on": "",
@@ -1478,7 +1478,7 @@
      ],
      "url": "http://www.iqiyi.com/a_1njmbrbnrad.html",
      "delta": 0,
-     "heat": 6130,
+     "heat": 6139,
      "cast": "朱亚文 俞灏明",
      "episodes": "全36集",
      "updated_on": "",
@@ -1497,7 +1497,7 @@
      ],
      "url": "http://www.iqiyi.com/a_uu6qr7xu7d.html",
      "delta": 0,
-     "heat": 5859,
+     "heat": 5865,
      "cast": "成毅 王和",
      "episodes": "全26集",
      "updated_on": "",
@@ -1517,7 +1517,7 @@
      ],
      "url": "http://www.iqiyi.com/a_117pdl3ojw5.html",
      "delta": 0,
-     "heat": 4465,
+     "heat": 4468,
      "cast": "郑家彬 蒋璐霞",
      "episodes": "全24集",
      "updated_on": "",
@@ -1536,8 +1536,8 @@
       "复仇"
      ],
      "url": "http://www.iqiyi.com/a_14alxkd5t0p.html",
-     "delta": 1,
-     "heat": 4253,
+     "delta": 0,
+     "heat": 4260,
      "cast": "韩东君 傅菁",
      "episodes": "全24集",
      "updated_on": "",
@@ -1556,8 +1556,8 @@
       "当代"
      ],
      "url": "http://www.iqiyi.com/a_13jun9wzsv9.html",
-     "delta": 1,
-     "heat": 4246,
+     "delta": 0,
+     "heat": 4252,
      "cast": "肖战 丁嘉丽",
      "episodes": "全29集",
      "updated_on": "",
@@ -1576,8 +1576,8 @@
       "领袖人物"
      ],
      "url": "http://www.iqiyi.com/a_tvpbj5vrrx.html",
-     "delta": 1,
-     "heat": 4088,
+     "delta": 0,
+     "heat": 4094,
      "cast": "于和伟 王劲松",
      "episodes": "全60集",
      "updated_on": "",
@@ -1596,8 +1596,8 @@
       "推理"
      ],
      "url": "http://www.iqiyi.com/a_1s3bo3gvi9t.html",
-     "delta": 1,
-     "heat": 3865,
+     "delta": 0,
+     "heat": 3871,
      "cast": "马吟吟 汪卓成",
      "episodes": "全20集",
      "updated_on": "",
@@ -1616,8 +1616,8 @@
       "当代"
      ],
      "url": "http://www.iqiyi.com/a_1cjd798exa1.html",
-     "delta": -4,
-     "heat": 3827,
+     "delta": 0,
+     "heat": 3830,
      "cast": "秦俊杰 李沐宸",
      "episodes": "全30集",
      "updated_on": "",
@@ -1637,7 +1637,7 @@
      ],
      "url": "http://www.iqiyi.com/a_16ucpowk17h.html",
      "delta": 0,
-     "heat": 3777,
+     "heat": 3783,
      "cast": "王楚然 丞磊",
      "episodes": "全32集",
      "updated_on": "",
@@ -1657,7 +1657,7 @@
      ],
      "url": "http://www.iqiyi.com/a_27r930p2tqp.html",
      "delta": 0,
-     "heat": 3535,
+     "heat": 3541,
      "cast": "成毅 曾舜晞",
      "episodes": "全40集",
      "updated_on": "",
@@ -1677,7 +1677,7 @@
      ],
      "url": "http://www.iqiyi.com/a_km3isv5eh1.html",
      "delta": 0,
-     "heat": 3518,
+     "heat": 3522,
      "cast": "张凌赫 田曦薇",
      "episodes": "全40集",
      "updated_on": "",
@@ -1697,7 +1697,7 @@
      ],
      "url": "http://www.iqiyi.com/a_heq2e0uadx.html",
      "delta": 0,
-     "heat": 3466,
+     "heat": 3471,
      "cast": "黄景瑜 孙千",
      "episodes": "全36集",
      "updated_on": "",
@@ -1717,7 +1717,7 @@
      ],
      "url": "http://www.iqiyi.com/a_258q54qxsf5.html",
      "delta": 0,
-     "heat": 3414,
+     "heat": 3417,
      "cast": "王皓 高叶",
      "episodes": "全22集",
      "updated_on": "",
@@ -1736,7 +1736,7 @@
      ],
      "url": "http://www.iqiyi.com/a_20iro6do9dl.html",
      "delta": 0,
-     "heat": 3311,
+     "heat": 3316,
      "cast": "张一山 李沐宸",
      "episodes": "全26集",
      "updated_on": "",
@@ -1756,7 +1756,7 @@
      ],
      "url": "http://www.iqiyi.com/a_1cq496iqxrp.html",
      "delta": 0,
-     "heat": 3285,
+     "heat": 3286,
      "cast": "卢昱晓 林一",
      "episodes": "全27集",
      "updated_on": "",
@@ -1775,11 +1775,11 @@
      ],
      "url": "http://www.iqiyi.com/a_1ah5njm32gp.html",
      "delta": 0,
-     "heat": 3263,
+     "heat": 3276,
      "cast": "林野 阿禾",
      "episodes": "全12集",
      "updated_on": "",
-     "is_new": true,
+     "is_new": false,
      "premiere": "2026-12-23",
      "baike_url": "https://baike.baidu.com/item/%E7%BA%A2%E7%BA%B8%E4%BC%9E%3A%E6%B8%A1%E9%AD%82%E7%AF%87"
     },
@@ -1793,7 +1793,7 @@
       "喜剧"
      ],
      "url": "http://www.iqiyi.com/a_19rrk2hct9.html",
-     "delta": -1,
+     "delta": 0,
      "heat": 3251,
      "cast": "闫妮 沙溢",
      "episodes": "全81集",
@@ -1813,8 +1813,8 @@
       "宫廷"
      ],
      "url": "http://www.iqiyi.com/a_19rrhc0u75.html",
-     "delta": 1,
-     "heat": 3149,
+     "delta": 0,
+     "heat": 3152,
      "cast": "胡歌 刘涛",
      "episodes": "全54集",
      "updated_on": "",
@@ -1833,8 +1833,8 @@
       "警匪"
      ],
      "url": "http://www.iqiyi.com/a_1fkgtbddd2x.html",
-     "delta": -1,
-     "heat": 3132,
+     "delta": 0,
+     "heat": 3136,
      "cast": "张译 张颂文",
      "episodes": "全39集",
      "updated_on": "",
@@ -1854,7 +1854,7 @@
      ],
      "url": "http://www.iqiyi.com/a_25vgx15887l.html",
      "delta": 0,
-     "heat": 3129,
+     "heat": 3132,
      "cast": "王骁 田曦薇",
      "episodes": "全24集",
      "updated_on": "",
@@ -1874,7 +1874,7 @@
      ],
      "url": "http://www.iqiyi.com/a_16gibutdgux.html",
      "delta": 0,
-     "heat": 3079,
+     "heat": 3082,
      "cast": "马伊琍 王佳佳",
      "episodes": "全34集",
      "updated_on": "",
@@ -1893,8 +1893,8 @@
       "古装"
      ],
      "url": "http://www.iqiyi.com/a_lx3ojrnwbx.html",
-     "delta": 1,
-     "heat": 3041,
+     "delta": 0,
+     "heat": 3045,
      "cast": "杨旭文 杨志刚",
      "episodes": "全40集",
      "updated_on": "",
@@ -1913,8 +1913,8 @@
       "罪案"
      ],
      "url": "http://www.iqiyi.com/a_1vw59ka40eh.html",
-     "delta": -1,
-     "heat": 2997,
+     "delta": 0,
+     "heat": 3001,
      "cast": "林柏叡 晏紫东",
      "episodes": "全36集",
      "updated_on": "",
@@ -1939,7 +1939,7 @@
      "cast": "沈疏影 顾既白",
      "episodes": "全12集",
      "updated_on": "2026-12-08",
-     "is_new": true,
+     "is_new": false,
      "director": "缪立飞 梁俊雄",
      "premiere": "2026-12-23",
      "baike_url": "https://baike.baidu.com/item/%E5%A5%B9%E6%98%AF%E8%B0%81"
@@ -1955,7 +1955,7 @@
       "内地"
      ],
      "url": "http://www.iqiyi.com/a_1unh07zsag5.html",
-     "delta": -1,
+     "delta": 0,
      "heat": null,
      "cast": "许卿 孙正柱",
      "episodes": "全26集",
@@ -1976,7 +1976,7 @@
       "宋元"
      ],
      "url": "http://www.iqiyi.com/a_v6mlz1mamh.html",
-     "delta": -1,
+     "delta": 0,
      "heat": null,
      "cast": "沈听澜 裴观澜 谢昭雪",
      "episodes": "全13集",
@@ -2082,7 +2082,7 @@
      "cast": "王浩男 范奇 郭佩娟",
      "episodes": "全24集",
      "updated_on": "2025-11-14",
-     "is_new": true,
+     "is_new": false,
      "premiere": "2025-11-12",
      "baike_url": "https://baike.baidu.com/item/%E7%BB%A3%E6%98%A5%E5%88%80%E4%B9%8B%E6%B0%B8%E4%B9%90%E9%A3%8E%E4%BA%91"
     },
@@ -2097,7 +2097,7 @@
       "内地"
      ],
      "url": "http://www.iqiyi.com/a_178mnfxxhhp.html",
-     "delta": -1,
+     "delta": 0,
      "heat": null,
      "cast": "黄轩 李庚希 张哲华",
      "episodes": "全16集",
@@ -2117,7 +2117,7 @@
       "古装"
      ],
      "url": "http://www.iqiyi.com/a_no9xm9m315.html",
-     "delta": -1,
+     "delta": 0,
      "heat": null,
      "cast": "邓为 向涵之 陈鑫海",
      "episodes": "全40集",
@@ -2138,7 +2138,7 @@
       "剧情"
      ],
      "url": "http://www.iqiyi.com/a_23zj9h07u11.html",
-     "delta": -1,
+     "delta": 0,
      "heat": null,
      "cast": "廖凡 尹昉 刘琳",
      "episodes": "全18集",
@@ -2201,7 +2201,7 @@
       "普通话"
      ],
      "url": "http://www.iqiyi.com/a_1trfen0qxxp.html",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "cast": "孙俪 罗晋 丁冠森",
      "episodes": "全17集",
@@ -2222,7 +2222,7 @@
       "古装"
      ],
      "url": "http://www.iqiyi.com/a_19rrjact0x.html",
-     "delta": -1,
+     "delta": 0,
      "heat": null,
      "cast": "梁冠华 张子健 吕中",
      "episodes": "全44集",
@@ -2327,7 +2327,7 @@
       "言情"
      ],
      "url": "http://www.iqiyi.com/a_19rrhc3o31.html",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "cast": "李光洁 马苏 李健",
      "episodes": "全45集",
@@ -2353,7 +2353,7 @@
      "cast": "张国立 王刚 张铁林",
      "episodes": "全43集",
      "updated_on": "2002-01-01",
-     "is_new": true,
+     "is_new": false,
      "director": "刘家成",
      "premiere": "2002-01-01",
      "baike_url": "https://baike.baidu.com/item/%E9%93%81%E9%BD%BF%E9%93%9C%E7%89%99%E7%BA%AA%E6%99%93%E5%B2%9A%E7%AC%AC%E4%BA%8C%E9%83%A8"
@@ -2388,7 +2388,7 @@
       "都市"
      ],
      "url": "http://www.iqiyi.com/a_22epz7sn91p.html",
-     "delta": -3,
+     "delta": 0,
      "heat": null,
      "cast": "白宇帆 那扎开提·买合木提 涂松岩",
      "episodes": "全20集",
@@ -2414,7 +2414,7 @@
      "cast": "罗云熙 白鹿 肖燕",
      "episodes": "全36集",
      "updated_on": "2020-09-27",
-     "is_new": true,
+     "is_new": false,
      "director": "于中中（导）",
      "premiere": "2020-09-27",
      "baike_url": "https://baike.baidu.com/item/%E5%8D%8A%E6%98%AF%E8%9C%9C%E7%B3%96%E5%8D%8A%E6%98%AF%E4%BC%A4"
@@ -2430,7 +2430,7 @@
       "谍战"
      ],
      "url": "http://www.iqiyi.com/a_29y3oknaivt.html",
-     "delta": -2,
+     "delta": 0,
      "heat": null,
      "cast": "黄景瑜 辛芷蕾 马思超",
      "episodes": "全40集",
@@ -2449,7 +2449,7 @@
      "release_ts": null,
      "desc": "郊外一起无头女尸案，撕开了星光夜总会罪恶的一面，方美茵是一名专业舞蹈学院的学生，在家庭变故后被迫成为星光夜的舞娘，上演一场舞娘争夺大战，曾经善良纯真的女孩，在名利场的漩涡中越陷越深",
      "cast": "王艺瑾 张睿婷 宋宁",
-     "book": "6650人预约",
+     "book": "6655人预约",
      "url": "https://www.iqiyi.com/v_h3i1muj32k.html",
      "director": "杨铭",
      "premiere": "2026-12-25",
@@ -2468,7 +2468,7 @@
      "release_ts": null,
      "desc": "你有多久没为一段“纯到极致”的爱情心动过了？当全世界都在教人清醒，你还愿意相信有人会为爱燃尽最后一滴血吗？ 狐族少女婴宁，笑容倾城，却身负封印——动情即痛，一笑便衰。社恐书生王子服",
      "cast": "婴宁 王子服",
-     "book": "2841人预约",
+     "book": "2845人预约",
      "url": "https://www.iqiyi.com/v_1p5zs07jaws.html",
      "director": "宗泽民",
      "episodes": "全21集",
@@ -3132,7 +3132,7 @@
      "release_ts": null,
      "desc": "中国成为一统国，自秦启之，自始皇帝启之。秦国国风，吹拂过帝王挥剑决浮云，吹拂过六国的哀婉悲歌，吹拂过长我禾黍的大渠水，吹拂过前线的拼杀与家书，将那段历史中鲜活的人物置于眼前，将秦王",
      "cast": "陈晓 张新成 代露娃 代旭",
-     "book": "12.5万人预约",
+     "book": "12.6万人预约",
      "url": "https://www.iqiyi.com/a_11f2zi2k6at.html",
      "baike_url": "https://baike.baidu.com/item/%E7%A7%A6%E8%B0%9C"
     },
@@ -3445,17 +3445,6 @@
      "baike_url": "https://baike.baidu.com/item/%E6%9B%BE%E6%9C%89%E4%B8%80%E4%B8%AA%E4%BA%BA%EF%BC%8C%E7%88%B1%E6%88%91%E5%A6%82%E7%94%9F%E5%91%BD"
     },
     {
-     "title": "天行九歌之举世无双",
-     "cover": "https://pic9.iqiyipic.com/image/20260902/42/e3/a_101442335_m_601_480_270.jpg",
-     "release": "即将上线",
-     "release_ts": null,
-     "desc": "九公子韩风归国后，为立足朝堂而破鬼兵谜案，也因此与卫庄、紫女、张贤相识，此案之后，以韩风为首的流沙团正式成立。少年们开启破谜案、斗反派，为理想为家国热血奋斗的征程。",
-     "cast": "杨旭文 王弘毅 孔雪儿",
-     "book": "1.9万人预约",
-     "url": "https://www.iqiyi.com/a_1snwv9v4x79.html",
-     "baike_url": "https://baike.baidu.com/item/%E5%A4%A9%E8%A1%8C%E4%B9%9D%E6%AD%8C%E4%B9%8B%E4%B8%BE%E4%B8%96%E6%97%A0%E5%8F%8C"
-    },
-    {
      "title": "听见你的爱",
      "cover": "https://pic1.iqiyipic.com/image/20261222/e6/34/a_101923096_m_601_m6_480_270.jpg",
      "release": "今日12:00上线",
@@ -3465,6 +3454,17 @@
      "book": "1.9万人预约",
      "url": "https://www.iqiyi.com/v_rw4j7t2png.html",
      "baike_url": "https://baike.baidu.com/item/%E5%90%AC%E8%A7%81%E4%BD%A0%E7%9A%84%E7%88%B1"
+    },
+    {
+     "title": "天行九歌之举世无双",
+     "cover": "https://pic9.iqiyipic.com/image/20260902/42/e3/a_101442335_m_601_480_270.jpg",
+     "release": "即将上线",
+     "release_ts": null,
+     "desc": "九公子韩风归国后，为立足朝堂而破鬼兵谜案，也因此与卫庄、紫女、张贤相识，此案之后，以韩风为首的流沙团正式成立。少年们开启破谜案、斗反派，为理想为家国热血奋斗的征程。",
+     "cast": "杨旭文 王弘毅 孔雪儿",
+     "book": "1.9万人预约",
+     "url": "https://www.iqiyi.com/a_1snwv9v4x79.html",
+     "baike_url": "https://baike.baidu.com/item/%E5%A4%A9%E8%A1%8C%E4%B9%9D%E6%AD%8C%E4%B9%8B%E4%B8%BE%E4%B8%96%E6%97%A0%E5%8F%8C"
     },
     {
      "title": "重症监护",
@@ -3528,7 +3528,7 @@
      "release_ts": null,
      "desc": "侯府嫡女沈清沅在父亲灵堂上被柳姨娘和二叔公合伙逼迫交出掌家权，沦落到和弟弟搬到破旧冷院居住，受尽柳姨娘与庶女妹妹的欺负，在冷院的密室偶然发现已故的母亲留下的旧妆匣中暗藏玄机，牵扯出",
      "cast": "沈清沅 沈清柔",
-     "book": "7787人预约",
+     "book": "7792人预约",
      "url": "https://www.iqiyi.com/v_wp5v57ogds.html",
      "baike_url": "https://baike.baidu.com/item/%E5%AB%A1%E5%A5%B3%E7%83%AC%E5%8D%8E"
     },
@@ -3561,7 +3561,7 @@
      "release_ts": null,
      "desc": "湘江战役惨烈落幕，红军指导员钟海樵死里逃生，头部受创记忆残缺，手握红绳钥匙潜入敌占岱县，奉命寻找代号三妹的地下接头人，护送一批救命西药追上大部队。入城之后，深陷多方势力绞杀：复仇心",
      "cast": "张铎（男） 谢甜甜 王玲玲 李炎峰",
-     "book": "2556人预约",
+     "book": "2560人预约",
      "url": "https://www.iqiyi.com/v_dpl8gwzi7o.html",
      "baike_url": "https://baike.baidu.com/item/%E5%AD%A4%E5%8B%87%E8%80%85"
     },
@@ -3572,7 +3572,7 @@
      "release_ts": null,
      "desc": "铁昭是镇北镖局少东家，被父亲逼着习武，却痴迷流云绣艺，无奈男扮女装潜入锦绣庄。何凌是锦绣庄大小姐，被母亲逼着学绣，却偏爱舞刀弄枪，被迫女扮男装混入镖局。两人在错位的身份里相遇，初时",
      "cast": "何凌 铁昭",
-     "book": "2087人预约",
+     "book": "2088人预约",
      "url": "https://www.iqiyi.com/v_d9ikeu1srw.html",
      "baike_url": "https://baike.baidu.com/item/%E5%8F%8C%E5%A6%86%E7%BC%98"
     },
@@ -3583,7 +3583,7 @@
      "release_ts": null,
      "desc": "1990年，咸阳少女周秀青为替弟弟偿还赔款被迫出嫁，逃婚后进入华胜纺织厂。她凭借机械技术天赋获得工作机会，与技术员史亮共同研发高速捻接器，却遭张光明等人陷害。两人携手查明真相，洗清",
      "cast": "蒋申 董浩然 李汶朔 周浩东",
-     "book": "1239人预约",
+     "book": "1242人预约",
      "url": "https://www.iqiyi.com/v_199a222h2n8.html",
      "baike_url": "https://baike.baidu.com/item/%E7%BB%BD%E6%94%BE%E5%90%A7%EF%BC%8C%E5%8E%82%E8%8A%B1"
     },
@@ -3594,7 +3594,7 @@
      "release_ts": null,
      "desc": "家人们谁懂啊！现代两个死对头在邮轮上大吵一架，女生直接坠海穿越，一睁眼成了后宫最惨答应。更离谱的是那个青梅竹马的死对头居然穿成了皇帝？！！太后算计她，贵妃毒害她，靖王半夜拿刀闯进她",
      "cast": "沈茸茸 顾晏辰",
-     "book": "807人预约",
+     "book": "811人预约",
      "url": "https://www.iqiyi.com/v_1fj6iynd9os.html",
      "baike_url": "https://baike.baidu.com/item/%E8%AF%AF%E5%85%A5%E5%90%9B%E5%BF%83"
     },
@@ -3605,7 +3605,7 @@
      "release_ts": null,
      "desc": "丞相庶女凌玥预知一场噩梦：穿越女子宋枝雅凭借“天选女主”姿态，搅乱将军府，害死她的嫡姐，构陷丞相通敌叛国，致使凌家满门覆灭，自己更是落得凄惨下场。为扭转宿命，凌玥替姐出嫁，成为将军",
      "cast": "孙蝉 顾亦辰",
-     "book": "520人预约",
+     "book": "521人预约",
      "url": "https://www.iqiyi.com/a_167k94sqfc9.html",
      "baike_url": "https://baike.baidu.com/item/%E7%BE%8E%E4%BA%BA%E6%94%BB%E5%BF%83%E8%AE%A1"
     }
@@ -3903,7 +3903,7 @@
       "剧情"
      ],
      "url": "https://www.mgtv.com/h/926374.html",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "cast": "徐浩伦,谭湘文,崔真真",
      "episodes": "全24集",
@@ -3922,7 +3922,7 @@
       "古装"
      ],
      "url": "https://www.mgtv.com/h/771610.html",
-     "delta": -1,
+     "delta": 0,
      "heat": null,
      "cast": "周也,丞磊,张康乐",
      "episodes": "全36集",
@@ -3959,7 +3959,7 @@
       "古装"
      ],
      "url": "https://www.mgtv.com/h/882034.html",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "cast": "邵芸,赵弈钦,林子璐",
      "episodes": "更新至24集",
@@ -3978,7 +3978,7 @@
       "古装"
      ],
      "url": "https://www.mgtv.com/h/296982.html",
-     "delta": -1,
+     "delta": 0,
      "heat": null,
      "cast": "林心如,杨幂,王丽坤",
      "episodes": "全40集",
@@ -4037,7 +4037,7 @@
       "悬疑"
      ],
      "url": "https://www.mgtv.com/h/857348.html",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "cast": "任运杰,戚砚笛",
      "episodes": "全24集",
@@ -4056,7 +4056,7 @@
       "悬疑"
      ],
      "url": "https://www.mgtv.com/h/457600.html",
-     "delta": -1,
+     "delta": 0,
      "heat": null,
      "cast": "柯颖,丞磊,王泽轩",
      "episodes": "全18集",
@@ -4152,7 +4152,7 @@
       "抗战"
      ],
      "url": "https://www.mgtv.com/h/388411.html",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "cast": "邢佳栋,屈玥,薛皓文",
      "episodes": "全32集",
@@ -4171,7 +4171,7 @@
       "爱情"
      ],
      "url": "https://www.mgtv.com/h/731684.html",
-     "delta": -1,
+     "delta": 0,
      "heat": null,
      "cast": "魏哲鸣,郑合惠子",
      "episodes": "全30集",
@@ -4210,7 +4210,7 @@
       "古装"
      ],
      "url": "https://www.mgtv.com/h/755976.html",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "cast": "杨紫,李现,魏哲鸣",
      "episodes": "全24集",
@@ -4230,7 +4230,7 @@
       "悬疑"
      ],
      "url": "https://www.mgtv.com/h/642790.html",
-     "delta": -1,
+     "delta": 0,
      "heat": null,
      "cast": "丁禹兮,邓恩熙,茅子俊",
      "episodes": "全40集",
@@ -4327,7 +4327,7 @@
       "剧情"
      ],
      "url": "https://www.mgtv.com/h/525991.html",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "cast": "蔡文静,韩东君,耿乐",
      "episodes": "全14集",
@@ -4345,7 +4345,7 @@
       "剧情"
      ],
      "url": "https://www.mgtv.com/h/925847.html",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "cast": "严子贤,侯呈玥",
      "episodes": "全24集",
@@ -4363,7 +4363,7 @@
       "年代"
      ],
      "url": "https://www.mgtv.com/h/743674.html",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "cast": "梅婷,田雨,陈昊宇",
      "episodes": "全40集",
@@ -4383,7 +4383,7 @@
       "职场"
      ],
      "url": "https://www.mgtv.com/h/625757.html",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "cast": "张佳宁,魏哲鸣,王真儿",
      "episodes": "全32集",
@@ -4402,7 +4402,7 @@
       "家庭"
      ],
      "url": "https://www.mgtv.com/h/601001.html",
-     "delta": 2,
+     "delta": 0,
      "heat": null,
      "cast": "张嘉益,陈好,王晓晨",
      "episodes": "全40集",
@@ -4421,7 +4421,7 @@
       "偶像"
      ],
      "url": "https://www.mgtv.com/h/329543.html",
-     "delta": 2,
+     "delta": 0,
      "heat": null,
      "cast": "赖冠霖,赵今麦,柴蔚",
      "episodes": "全36集",
@@ -4441,7 +4441,7 @@
       "爱情"
      ],
      "url": "https://www.mgtv.com/h/919355.html",
-     "delta": -6,
+     "delta": 0,
      "heat": null,
      "cast": "孙晨竣,林柒予,王子禾",
      "episodes": "全24集",
@@ -4458,7 +4458,7 @@
       "校园"
      ],
      "url": "https://www.mgtv.com/h/363132.html",
-     "delta": -2,
+     "delta": 0,
      "heat": null,
      "cast": "陈哲远,徐梦洁,王泽轩",
      "episodes": "全24集",
@@ -4556,7 +4556,7 @@
      "heat": null,
      "cast": "赵丽颖,林更新,辛云来",
      "episodes": "全39集",
-     "is_new": true,
+     "is_new": false,
      "director": "邓科",
      "premiere": "2024-03-18",
      "baike_url": "https://baike.baidu.com/item/%E4%B8%8E%E5%87%A4%E8%A1%8C"
@@ -4638,7 +4638,7 @@
     {
      "rank": 1,
      "title": "隐瞒之事",
-     "cover": "http://liangcang-material.alicdn.com/prod/upload/d8bbbe2fb3564c25a8eb0f5982dc6b0e.webp.jpg",
+     "cover": "http://liangcang-material.alicdn.com/prod/upload/50879c8b5bc245b682df59b3ec7caf39.webp.jpg",
      "desc": "杜现冒用他人身份多年，刑警妻子池澜追查旧案，线索竟指向枕边人——他究竟是不是真凶？",
      "tags": [
       "剧情",
@@ -4677,7 +4677,7 @@
     {
      "rank": 3,
      "title": "疾风劲草",
-     "cover": "http://liangcang-material.alicdn.com/prod/upload/3cf373575d464634b16ec4d4ffe6416d.webp.jpg",
+     "cover": "http://liangcang-material.alicdn.com/prod/upload/548b37720b5143b49fb615ab5fefe92a.webp.jpg",
      "desc": "特工沈放诈死隐匿多年，却意外再遭招募。从家庭煮夫到致命猎手，他重返谍局，反手制敌。",
      "tags": [
       "剧情",
@@ -4697,7 +4697,7 @@
     {
      "rank": 4,
      "title": "谷雨",
-     "cover": "http://liangcang-material.alicdn.com/prod/upload/7548691ac2754ce492a6a8f6c150c99f.webp.jpg",
+     "cover": "http://liangcang-material.alicdn.com/prod/upload/5f6fc51cb730476dbcc597de32bba8c4.webp.jpg",
      "desc": "百亿巨案黑白交锋，欧阳煦坚定寻真相，昔日兄弟周海洋竟黑化当大佬，正邪兄弟对峙一触即发！",
      "tags": [
       "当代",
@@ -4717,7 +4717,7 @@
     {
      "rank": 5,
      "title": "嫁金钗",
-     "cover": "http://liangcang-material.alicdn.com/prod/upload/121de5bf4c944384987aedef2d2983ff.webp.jpg",
+     "cover": "http://liangcang-material.alicdn.com/prod/upload/8161c6887a194c47b25a214897f43f54.webp.jpg",
      "desc": "夜香女因酷似千金替嫁冲喜，凭野心智谋周旋险局，揭开身世之谜，逆袭过出光芒万丈锦绣人生。",
      "tags": [
       "虚构朝代",
@@ -4737,7 +4737,7 @@
     {
      "rank": 6,
      "title": "不为人知的故事",
-     "cover": "http://liangcang-material.alicdn.com/prod/upload/237c0d74199b4144bd8f9c3281707535.webp.jpg",
+     "cover": "http://liangcang-material.alicdn.com/prod/upload/8100587eea994cc68081eafdaa7a2799.webp.jpg",
      "desc": "文物修复师杨昭与缉毒警陈铭生相识相知，陈铭生突然消失，三年后两人重逢，再续前缘。",
      "tags": [
       "剧情",
@@ -4775,11 +4775,11 @@
     {
      "rank": 8,
      "title": "裙下之臣",
-     "cover": "http://liangcang-material.alicdn.com/prod/upload/ae77d67aef41427db6e80770acf6a859.webp.jpg",
+     "cover": "http://liangcang-material.alicdn.com/prod/upload/c9296a63795b43119f0dae0769a82b45.webp.jpg",
      "desc": "陆擎苍与沈疏影受阴阳蛊同生共死，互为劲敌，在权谋缠斗里释疑携手，倾心相守。",
      "tags": [],
      "url": "https://so.youku.com/search_video/q_%E8%A3%99%E4%B8%8B%E4%B9%8B%E8%87%A3",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "baike_url": "https://baike.baidu.com/item/%E8%A3%99%E4%B8%8B%E4%B9%8B%E8%87%A3"
@@ -4795,7 +4795,7 @@
       "奇幻"
      ],
      "url": "https://so.youku.com/search_video/q_%E4%B9%9D%E9%97%A8",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "陈伟霆 曾舜晞 陈瑶 王奕婷",
@@ -4807,7 +4807,7 @@
     {
      "rank": 10,
      "title": "冬城猎凶",
-     "cover": "http://liangcang-material.alicdn.com/prod/upload/de74c3185fdf419182ca6598ab7d98ab.webp.jpg",
+     "cover": "http://liangcang-material.alicdn.com/prod/upload/bcf407ef0edf4858b0a4f8fd97205606.webp.jpg",
      "desc": "银行大劫案，搅动大城风云；儿童拐卖案，重起罪恶迷雾。双时空、案中案，极致追凶。",
      "tags": [
       "当代",
@@ -4815,7 +4815,7 @@
       "悬疑"
      ],
      "url": "https://so.youku.com/search_video/q_%E5%86%AC%E5%9F%8E%E7%8C%8E%E5%87%B6",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "王阳 万茜 余文乐 李纯",
@@ -4835,7 +4835,7 @@
       "奇幻"
      ],
      "url": "https://so.youku.com/search_video/q_%E6%9C%88%E9%B3%9E%E7%BB%AE%E7%BA%AA",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "鞠婧祎 曾舜晞 陈都灵 田嘉瑞",
@@ -4846,14 +4846,14 @@
     {
      "rank": 12,
      "title": "翘楚",
-     "cover": "http://liangcang-material.alicdn.com/prod/upload/8d5df9e2761a4ec9a2798be7b0958015.webp.jpg",
+     "cover": "http://liangcang-material.alicdn.com/prod/upload/1b7420f2b2944210a19571dfa9d767e7.webp.jpg",
      "desc": "楚朝为改变灭族的可悲命运主动出击，与谢燕来携手，助皇孙登基，让大楚百姓远离战火。",
      "tags": [
       "剧情",
       "古装"
      ],
      "url": "https://so.youku.com/search_video/q_%E7%BF%98%E6%A5%9A",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "陈都灵 周翊然 唐晓天 王瑞昌",
@@ -4864,20 +4864,20 @@
     },
     {
      "rank": 13,
-     "title": "1万人感兴趣",
-     "cover": "https://acg.youku.com/webfile/vsBJLADEioqEA8MlFQCmTwKI9PsEjypH.jpg",
+     "title": "经典回归，玩法升级",
+     "cover": "https://acg.youku.com/webfile/G9Yxh6kX1tbzRVYLcniLv2KLvv0CCwyK.jpg",
      "desc": "",
      "tags": [],
-     "url": "https://so.youku.com/search_video/q_1%E4%B8%87%E4%BA%BA%E6%84%9F%E5%85%B4%E8%B6%A3",
+     "url": "https://so.youku.com/search_video/q_%E7%BB%8F%E5%85%B8%E5%9B%9E%E5%BD%92%EF%BC%8C%E7%8E%A9%E6%B3%95%E5%8D%87%E7%BA%A7",
      "delta": 0,
      "heat": null,
      "is_new": true,
-     "baike_url": "https://baike.baidu.com/item/1%E4%B8%87%E4%BA%BA%E6%84%9F%E5%85%B4%E8%B6%A3"
+     "baike_url": "https://baike.baidu.com/item/%E7%BB%8F%E5%85%B8%E5%9B%9E%E5%BD%92%EF%BC%8C%E7%8E%A9%E6%B3%95%E5%8D%87%E7%BA%A7"
     },
     {
      "rank": 14,
      "title": "名媛望族",
-     "cover": "http://liangcang-material.alicdn.com/prod/upload/bfcda93125b145008122add2765a7b18.webp.jpg",
+     "cover": "http://liangcang-material.alicdn.com/prod/upload/574c92c5296a4467ab826533c30f65aa.webp.jpg",
      "desc": "解读华人大状浮华一生",
      "tags": [
       "婚姻",
@@ -4887,7 +4887,7 @@
      "url": "https://v.youku.com/v_show/id_80ddbf84a3c211e19498.html",
      "delta": 0,
      "heat": null,
-     "is_new": true,
+     "is_new": false,
      "cast": "刘松仁 杨茜尧 韩马利 马国明",
      "premiere": "2023-03-01",
      "episodes": "全40集",
@@ -4903,7 +4903,7 @@
       "剧情"
      ],
      "url": "https://v.youku.com/v_show/id_efbfbd29efbfbd773628.html",
-     "delta": 2,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "丁冠森 薛昊婧",
@@ -4914,19 +4914,19 @@
     {
      "rank": 16,
      "title": "秘密花园",
-     "cover": "http://liangcang-material.alicdn.com/prod/upload/2a28cff1e47142deaa3d65403138feab.webp.jpg",
+     "cover": "http://liangcang-material.alicdn.com/prod/upload/b7d3a5d4160444d89dbb346e3482d563.webp.jpg",
      "desc": "富豪社长爱上特技演员，两人意外灵魂互换，开始了一段身份错位的奇幻旅程。",
      "tags": [],
      "url": "https://v.youku.com/v_show/id_49845cc8ed7a11df97c0.html",
      "delta": 0,
      "heat": null,
-     "is_new": true,
+     "is_new": false,
      "baike_url": "https://baike.baidu.com/item/%E7%A7%98%E5%AF%86%E8%8A%B1%E5%9B%AD"
     },
     {
      "rank": 17,
      "title": "十万狂花入梦来",
-     "cover": "http://liangcang-material.alicdn.com/prod/upload/0799e66d4c9f4e8ba913f10116b54f34.webp.jpg",
+     "cover": "http://liangcang-material.alicdn.com/prod/upload/26dcc3f7a91b418caad304e676abe939.webp.jpg",
      "desc": "魔头岐凤殷与少女鸭毛被迫绑定，共破六件诡案，洗清污名救赎彼此，终得相守。",
      "tags": [
       "爱情",
@@ -4934,7 +4934,7 @@
       "古装"
      ],
      "url": "https://v.youku.com/v_show/id_adcf514e1f7b412a91e3.html",
-     "delta": -9,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "李宏毅 孙珍妮 赵昭仪 张康乐",
@@ -4966,7 +4966,7 @@
     {
      "rank": 19,
      "title": "早春晴朗",
-     "cover": "http://liangcang-material.alicdn.com/prod/upload/12d9456a60474278b2fadba817f8f81a.webp.jpg",
+     "cover": "http://liangcang-material.alicdn.com/prod/upload/608786a889bc4ca9b755fa8a9af839c1.webp.jpg",
      "desc": "北漂伊始的尚之桃与极具天赋的“鬼才”栾念狭路相逢，二人在都市丛林中极限拉扯、分分合合。",
      "tags": [
       "当代",
@@ -4986,7 +4986,7 @@
     {
      "rank": 20,
      "title": "无可替代",
-     "cover": "http://liangcang-material.alicdn.com/prod/upload/2ab6a15d7cf642a8b32f29fd5a007820.webp.jpg",
+     "cover": "http://liangcang-material.alicdn.com/prod/upload/12abb130ef2e445c94953d2db3841837.webp.jpg",
      "desc": "徐迟怀揣信念踏入咨询业，与精英合伙人叶信之从师徒到并肩，最终成为无可替代的彼此。",
      "tags": [
       "都市",
@@ -4995,7 +4995,7 @@
      "url": "https://v.youku.com/v_show/id_cecc549f56364534bebf.html",
      "delta": 0,
      "heat": null,
-     "is_new": true,
+     "is_new": false,
      "cast": "赵今麦 魏大勋 王锵 白冰",
      "director": "陈铭章 陈世峄",
      "premiere": "2026-09-28",
@@ -5005,7 +5005,7 @@
     {
      "rank": 21,
      "title": "新聊斋志异",
-     "cover": "http://liangcang-material.alicdn.com/prod/upload/17cdef3e832c436f844beed044ea50bc.webp.jpg",
+     "cover": "http://liangcang-material.alicdn.com/prod/upload/9774b87cc5724c55b75d2d82c9c26212.webp.jpg",
      "desc": "由6部经典聊斋故事组成，至诚爱情皆刻骨铭心各具特色，带你进入浪漫的奇幻世界。",
      "tags": [
       "爱情",
@@ -5013,7 +5013,7 @@
       "奇幻"
      ],
      "url": "https://v.youku.com/v_show/id_cbffbe26962411de83b1.html",
-     "delta": 2,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "林志颖 黄晓明 胡可 李冰冰",
@@ -5025,7 +5025,7 @@
     {
      "rank": 22,
      "title": "难哄",
-     "cover": "http://liangcang-material.alicdn.com/prod/upload/bc6a11e1aff3418c9fb274461dc54a88.webp.jpg",
+     "cover": "http://liangcang-material.alicdn.com/prod/upload/689ba6fd68244226aba5eac31ec0c5d9.webp.jpg",
      "desc": "机缘巧合下，温以凡跟曾经被她拒绝过的高中同学桑延过上了合租的生活。",
      "tags": [
       "甜虐爱情",
@@ -5033,7 +5033,7 @@
       "偶像爱情"
      ],
      "url": "https://v.youku.com/v_show/id_aefa5bc564b44f50ae4d.html",
-     "delta": 3,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "白敬亭 章若楠",
@@ -5044,19 +5044,19 @@
     {
      "rank": 23,
      "title": "大明风华 TV版",
-     "cover": "http://liangcang-material.alicdn.com/prod/upload/8d67e25830b04f43893a09a8c1f9c896.webp.jpg",
+     "cover": "http://liangcang-material.alicdn.com/prod/upload/2b48ade5f7494794b882c9ccd40cbaa0.webp.jpg",
      "desc": "大明盛世，靖难之后，若微目睹宫廷政变，历经五帝六朝，终以智慧守护江山。",
      "tags": [],
      "url": "https://v.youku.com/v_show/id_3d167d3aefbfbd1f11ef.html",
      "delta": 0,
      "heat": null,
-     "is_new": true,
+     "is_new": false,
      "baike_url": "https://baike.baidu.com/item/%E5%A4%A7%E6%98%8E%E9%A3%8E%E5%8D%8E%20TV%E7%89%88"
     },
     {
      "rank": 24,
      "title": "潜伏",
-     "cover": "http://liangcang-material.alicdn.com/prod/upload/854aad050752412ea30a967e5e5a278b.webp.jpg",
+     "cover": "http://liangcang-material.alicdn.com/prod/upload/ab7d91b16f2d406c8fe6b29e1eb520dc.webp.jpg",
      "desc": "抗日战争尾声，余则成伪装身份，卧底国民党，与火爆“冒牌夫人”翠平共揭斗争风云。",
      "tags": [
       "悬疑",
@@ -5064,7 +5064,7 @@
       "历史"
      ],
      "url": "https://v.youku.com/v_show/id_cc124dd4962411de83b1.html",
-     "delta": 2,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "孙红雷 姚晨 沈傲君 祖峰",
@@ -5086,7 +5086,7 @@
      "url": "https://v.youku.com/v_show/id_aabd0d1709214ada89a3.html",
      "delta": 0,
      "heat": null,
-     "is_new": true,
+     "is_new": false,
      "cast": "罗云熙 白鹿 陈都灵",
      "director": "鞠觉亮",
      "premiere": "2023-04-06",
@@ -5096,7 +5096,7 @@
     {
      "rank": 26,
      "title": "异人之下",
-     "cover": "http://liangcang-material.alicdn.com/prod/upload/3c84867f800c43ea8824ce14fe7e20b4.webp.jpg",
+     "cover": "http://liangcang-material.alicdn.com/prod/upload/503bedb1a114443d98c897a60d1ce41b.webp.jpg",
      "desc": "平凡少年因爷爷尸体失踪意外卷入“异人”世界，渐渐融入异人江湖，与神秘少女联手克服危机。",
      "tags": [
       "都市奇幻",
@@ -5104,7 +5104,7 @@
       "友情"
      ],
      "url": "https://v.youku.com/v_show/id_bddf7b6ecfdf46fb980e.html",
-     "delta": 1,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "彭昱畅 侯明昊 王影璐 王学圻",
@@ -5124,7 +5124,7 @@
       "逆袭"
      ],
      "url": "https://v.youku.com/v_show/id_06efbfbd08efbfbdefbf.html",
-     "delta": 11,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "肖战 张婧仪 周奇 黄觉",
@@ -5143,7 +5143,7 @@
       "古装"
      ],
      "url": "https://v.youku.com/v_show/id_eaea48e7a4c746c7b62b.html",
-     "delta": 11,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "杨洋 金晨 汪铎 赵小棠",
@@ -5163,7 +5163,7 @@
       "复仇"
      ],
      "url": "https://v.youku.com/v_show/id_beecc45b903b4ea9b19a.html",
-     "delta": 11,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "成毅 刘奕君 王劲松 周奇",
@@ -5184,7 +5184,7 @@
      "url": "https://v.youku.com/v_show/id_dceb71b3e5f8431ba4af.html",
      "delta": 0,
      "heat": null,
-     "is_new": true,
+     "is_new": false,
      "cast": "彭昱畅 王影璐 侯明昊 文淇",
      "director": "许宏宇",
      "premiere": "2025-01-18",
@@ -5204,7 +5204,7 @@
      "url": "https://v.youku.com/v_show/id_cbff0b0703e54d659628.html",
      "delta": 0,
      "heat": null,
-     "is_new": true,
+     "is_new": false,
      "cast": "张译 李光洁 蒋欣 刘佳",
      "director": "傅东育",
      "premiere": "2025-06-24",
@@ -5224,7 +5224,7 @@
      "url": "https://v.youku.com/v_show/id_daafdde1e4e94539bc64.html",
      "delta": 0,
      "heat": null,
-     "is_new": true,
+     "is_new": false,
      "cast": "李宏毅 刘学义 敖瑞鹏",
      "director": "尹涛",
      "premiere": "2022-12-26",
@@ -5238,7 +5238,7 @@
      "desc": "上古遗族颜淡与应渊历经八百年情劫。与九鳍余墨相依，共助天师唐周寻神器，终识真爱。",
      "tags": [],
      "url": "https://v.youku.com/v_show/id_ebafe29c0cce4861bc1a.html",
-     "delta": 3,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "baike_url": "https://baike.baidu.com/item/%E6%B2%89%E9%A6%99%E5%A6%82%E5%B1%91%C2%B7%E6%B2%89%E9%A6%99%E9%87%8D%E5%8D%8E"
@@ -5256,7 +5256,7 @@
      "url": "https://v.youku.com/v_show/id_edfdfcee7b4748b8b74a.html",
      "delta": 0,
      "heat": null,
-     "is_new": true,
+     "is_new": false,
      "cast": "赵露思 陈哲远 马伯骞 曾黎",
      "director": "李青蓉",
      "premiere": "2023-06-20",
@@ -5274,7 +5274,7 @@
       "古装"
      ],
      "url": "https://v.youku.com/v_show/id_dacbdc8c3f364e1da55f.html",
-     "delta": -7,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "白鹿 王一哲 金晨 郑湫泓",
@@ -5292,7 +5292,7 @@
      "url": "https://v.youku.com/v_show/id_c88ac4a7efbfbd4911ef.html",
      "delta": 0,
      "heat": null,
-     "is_new": true,
+     "is_new": false,
      "baike_url": "https://baike.baidu.com/item/%E7%83%AD%E8%A1%80%E5%90%8C%E8%A1%8C%E8%89%B3%E5%8A%BF%E7%95%AA"
     },
     {
@@ -5308,7 +5308,7 @@
      "url": "https://v.youku.com/v_show/id_85aa15ea054c4f61a195.html",
      "delta": 0,
      "heat": null,
-     "is_new": true,
+     "is_new": false,
      "cast": "冯绍峰 陈宝国 颖儿 何晟铭",
      "director": "高希希 赵立军",
      "premiere": "2022-04-06",
@@ -5327,7 +5327,7 @@
      "url": "https://v.youku.com/v_show/id_fefcdf0f2324489b8600.html",
      "delta": 0,
      "heat": null,
-     "is_new": true,
+     "is_new": false,
      "cast": "刘诗诗 窦骁 郑业成 宣璐",
      "director": "柏杉",
      "premiere": "2025-02-07",
@@ -5345,7 +5345,7 @@
       "虚构朝代"
      ],
      "url": "https://v.youku.com/v_show/id_dbaec98a534746888182.html",
-     "delta": -6,
+     "delta": 0,
      "heat": null,
      "is_new": false,
      "cast": "谭松韵 郑业成 经超 陈小纭",
@@ -5363,7 +5363,7 @@
      "url": "https://v.youku.com/v_show/id_6c09efbfbd48efbfbd48.html",
      "delta": 0,
      "heat": null,
-     "is_new": true,
+     "is_new": false,
      "baike_url": "https://baike.baidu.com/item/%E4%B8%8A%E9%98%B3%E8%B5%8B"
     }
    ],
@@ -7124,7 +7124,7 @@
    {
     "platform": "youku",
     "title": "隐瞒之事",
-    "cover": "http://liangcang-material.alicdn.com/prod/upload/d8bbbe2fb3564c25a8eb0f5982dc6b0e.webp.jpg",
+    "cover": "http://liangcang-material.alicdn.com/prod/upload/50879c8b5bc245b682df59b3ec7caf39.webp.jpg",
     "premiere": "2026-12-17",
     "days_ago": 7,
     "rank": 1,
@@ -7160,7 +7160,7 @@
    {
     "platform": "youku",
     "title": "疾风劲草",
-    "cover": "http://liangcang-material.alicdn.com/prod/upload/3cf373575d464634b16ec4d4ffe6416d.webp.jpg",
+    "cover": "http://liangcang-material.alicdn.com/prod/upload/548b37720b5143b49fb615ab5fefe92a.webp.jpg",
     "premiere": "2026-12-04",
     "days_ago": 20,
     "rank": 3,
@@ -7213,7 +7213,7 @@
    {
     "platform": "youku",
     "title": "不为人知的故事",
-    "cover": "http://liangcang-material.alicdn.com/prod/upload/237c0d74199b4144bd8f9c3281707535.webp.jpg",
+    "cover": "http://liangcang-material.alicdn.com/prod/upload/8100587eea994cc68081eafdaa7a2799.webp.jpg",
     "premiere": "2026-11-26",
     "days_ago": 28,
     "rank": 6,
@@ -7248,7 +7248,7 @@
    {
     "platform": "youku",
     "title": "十万狂花入梦来",
-    "cover": "http://liangcang-material.alicdn.com/prod/upload/0799e66d4c9f4e8ba913f10116b54f34.webp.jpg",
+    "cover": "http://liangcang-material.alicdn.com/prod/upload/26dcc3f7a91b418caad304e676abe939.webp.jpg",
     "premiere": "2026-11-15",
     "days_ago": 39,
     "rank": 17,
@@ -7266,7 +7266,7 @@
    {
     "platform": "youku",
     "title": "谷雨",
-    "cover": "http://liangcang-material.alicdn.com/prod/upload/7548691ac2754ce492a6a8f6c150c99f.webp.jpg",
+    "cover": "http://liangcang-material.alicdn.com/prod/upload/5f6fc51cb730476dbcc597de32bba8c4.webp.jpg",
     "premiere": "2026-11-05",
     "days_ago": 49,
     "rank": 4,
@@ -7284,7 +7284,7 @@
    {
     "platform": "youku",
     "title": "嫁金钗",
-    "cover": "http://liangcang-material.alicdn.com/prod/upload/121de5bf4c944384987aedef2d2983ff.webp.jpg",
+    "cover": "http://liangcang-material.alicdn.com/prod/upload/8161c6887a194c47b25a214897f43f54.webp.jpg",
     "premiere": "2026-10-16",
     "days_ago": 69,
     "rank": 5,
@@ -7302,7 +7302,7 @@
    {
     "platform": "youku",
     "title": "无可替代",
-    "cover": "http://liangcang-material.alicdn.com/prod/upload/2ab6a15d7cf642a8b32f29fd5a007820.webp.jpg",
+    "cover": "http://liangcang-material.alicdn.com/prod/upload/12abb130ef2e445c94953d2db3841837.webp.jpg",
     "premiere": "2026-09-28",
     "days_ago": 87,
     "rank": 20,
@@ -7319,7 +7319,7 @@
    {
     "platform": "youku",
     "title": "冬城猎凶",
-    "cover": "http://liangcang-material.alicdn.com/prod/upload/de74c3185fdf419182ca6598ab7d98ab.webp.jpg",
+    "cover": "http://liangcang-material.alicdn.com/prod/upload/bcf407ef0edf4858b0a4f8fd97205606.webp.jpg",
     "premiere": "2026-09-10",
     "days_ago": 105,
     "rank": 10,
@@ -7337,7 +7337,7 @@
    {
     "platform": "youku",
     "title": "早春晴朗",
-    "cover": "http://liangcang-material.alicdn.com/prod/upload/12d9456a60474278b2fadba817f8f81a.webp.jpg",
+    "cover": "http://liangcang-material.alicdn.com/prod/upload/608786a889bc4ca9b755fa8a9af839c1.webp.jpg",
     "premiere": "2026-08-26",
     "days_ago": 120,
     "rank": 19,
@@ -7373,7 +7373,7 @@
    {
     "platform": "youku",
     "title": "翘楚",
-    "cover": "http://liangcang-material.alicdn.com/prod/upload/8d5df9e2761a4ec9a2798be7b0958015.webp.jpg",
+    "cover": "http://liangcang-material.alicdn.com/prod/upload/1b7420f2b2944210a19571dfa9d767e7.webp.jpg",
     "premiere": "2026-06-02",
     "days_ago": 205,
     "rank": 12,
@@ -7479,7 +7479,7 @@
    {
     "platform": "youku",
     "title": "难哄",
-    "cover": "http://liangcang-material.alicdn.com/prod/upload/bc6a11e1aff3418c9fb274461dc54a88.webp.jpg",
+    "cover": "http://liangcang-material.alicdn.com/prod/upload/689ba6fd68244226aba5eac31ec0c5d9.webp.jpg",
     "premiere": "2025-02-18",
     "days_ago": 674,
     "rank": 22,
@@ -7531,7 +7531,7 @@
    {
     "platform": "youku",
     "title": "异人之下",
-    "cover": "http://liangcang-material.alicdn.com/prod/upload/3c84867f800c43ea8824ce14fe7e20b4.webp.jpg",
+    "cover": "http://liangcang-material.alicdn.com/prod/upload/503bedb1a114443d98c897a60d1ce41b.webp.jpg",
     "premiere": "2023-08-04",
     "days_ago": 1238,
     "rank": 26,
@@ -7585,7 +7585,7 @@
    {
     "platform": "youku",
     "title": "名媛望族",
-    "cover": "http://liangcang-material.alicdn.com/prod/upload/bfcda93125b145008122add2765a7b18.webp.jpg",
+    "cover": "http://liangcang-material.alicdn.com/prod/upload/574c92c5296a4467ab826533c30f65aa.webp.jpg",
     "premiere": "2023-03-01",
     "days_ago": 1394,
     "rank": 14,
@@ -7782,7 +7782,7 @@
   {
    "platform": "youku",
    "title": "隐瞒之事",
-   "cover": "http://liangcang-material.alicdn.com/prod/upload/d8bbbe2fb3564c25a8eb0f5982dc6b0e.webp.jpg",
+   "cover": "http://liangcang-material.alicdn.com/prod/upload/50879c8b5bc245b682df59b3ec7caf39.webp.jpg",
    "premiere": "2026-12-17",
    "days_ago": 7,
    "rank": 1,
@@ -7953,7 +7953,7 @@
   {
    "platform": "youku",
    "title": "疾风劲草",
-   "cover": "http://liangcang-material.alicdn.com/prod/upload/3cf373575d464634b16ec4d4ffe6416d.webp.jpg",
+   "cover": "http://liangcang-material.alicdn.com/prod/upload/548b37720b5143b49fb615ab5fefe92a.webp.jpg",
    "premiere": "2026-12-04",
    "days_ago": 20,
    "rank": 3,
@@ -8106,7 +8106,7 @@
   {
    "platform": "youku",
    "title": "不为人知的故事",
-   "cover": "http://liangcang-material.alicdn.com/prod/upload/237c0d74199b4144bd8f9c3281707535.webp.jpg",
+   "cover": "http://liangcang-material.alicdn.com/prod/upload/8100587eea994cc68081eafdaa7a2799.webp.jpg",
    "premiere": "2026-11-26",
    "days_ago": 28,
    "rank": 6,
@@ -8192,7 +8192,7 @@
   {
    "platform": "youku",
    "title": "十万狂花入梦来",
-   "cover": "http://liangcang-material.alicdn.com/prod/upload/0799e66d4c9f4e8ba913f10116b54f34.webp.jpg",
+   "cover": "http://liangcang-material.alicdn.com/prod/upload/26dcc3f7a91b418caad304e676abe939.webp.jpg",
    "premiere": "2026-11-15",
    "days_ago": 39,
    "rank": 17,
@@ -8228,7 +8228,7 @@
   {
    "platform": "youku",
    "title": "谷雨",
-   "cover": "http://liangcang-material.alicdn.com/prod/upload/7548691ac2754ce492a6a8f6c150c99f.webp.jpg",
+   "cover": "http://liangcang-material.alicdn.com/prod/upload/5f6fc51cb730476dbcc597de32bba8c4.webp.jpg",
    "premiere": "2026-11-05",
    "days_ago": 49,
    "rank": 4,
@@ -8334,7 +8334,7 @@
   {
    "platform": "youku",
    "title": "嫁金钗",
-   "cover": "http://liangcang-material.alicdn.com/prod/upload/121de5bf4c944384987aedef2d2983ff.webp.jpg",
+   "cover": "http://liangcang-material.alicdn.com/prod/upload/8161c6887a194c47b25a214897f43f54.webp.jpg",
    "premiere": "2026-10-16",
    "days_ago": 69,
    "rank": 5,
@@ -8466,7 +8466,7 @@
   {
    "platform": "youku",
    "title": "无可替代",
-   "cover": "http://liangcang-material.alicdn.com/prod/upload/2ab6a15d7cf642a8b32f29fd5a007820.webp.jpg",
+   "cover": "http://liangcang-material.alicdn.com/prod/upload/12abb130ef2e445c94953d2db3841837.webp.jpg",
    "premiere": "2026-09-28",
    "days_ago": 87,
    "rank": 20,
@@ -8501,7 +8501,7 @@
   {
    "platform": "youku",
    "title": "冬城猎凶",
-   "cover": "http://liangcang-material.alicdn.com/prod/upload/de74c3185fdf419182ca6598ab7d98ab.webp.jpg",
+   "cover": "http://liangcang-material.alicdn.com/prod/upload/bcf407ef0edf4858b0a4f8fd97205606.webp.jpg",
    "premiere": "2026-09-10",
    "days_ago": 105,
    "rank": 10,
@@ -8552,7 +8552,7 @@
   {
    "platform": "youku",
    "title": "早春晴朗",
-   "cover": "http://liangcang-material.alicdn.com/prod/upload/12d9456a60474278b2fadba817f8f81a.webp.jpg",
+   "cover": "http://liangcang-material.alicdn.com/prod/upload/608786a889bc4ca9b755fa8a9af839c1.webp.jpg",
    "premiere": "2026-08-26",
    "days_ago": 120,
    "rank": 19,
@@ -8741,7 +8741,7 @@
   {
    "platform": "youku",
    "title": "翘楚",
-   "cover": "http://liangcang-material.alicdn.com/prod/upload/8d5df9e2761a4ec9a2798be7b0958015.webp.jpg",
+   "cover": "http://liangcang-material.alicdn.com/prod/upload/1b7420f2b2944210a19571dfa9d767e7.webp.jpg",
    "premiere": "2026-06-02",
    "days_ago": 205,
    "rank": 12,
@@ -9371,7 +9371,7 @@
   {
    "platform": "youku",
    "title": "难哄",
-   "cover": "http://liangcang-material.alicdn.com/prod/upload/bc6a11e1aff3418c9fb274461dc54a88.webp.jpg",
+   "cover": "http://liangcang-material.alicdn.com/prod/upload/689ba6fd68244226aba5eac31ec0c5d9.webp.jpg",
    "premiere": "2025-02-18",
    "days_ago": 674,
    "rank": 22,
@@ -9598,7 +9598,7 @@
   {
    "platform": "youku",
    "title": "异人之下",
-   "cover": "http://liangcang-material.alicdn.com/prod/upload/3c84867f800c43ea8824ce14fe7e20b4.webp.jpg",
+   "cover": "http://liangcang-material.alicdn.com/prod/upload/503bedb1a114443d98c897a60d1ce41b.webp.jpg",
    "premiere": "2023-08-04",
    "days_ago": 1238,
    "rank": 26,
@@ -9652,7 +9652,7 @@
   {
    "platform": "youku",
    "title": "名媛望族",
-   "cover": "http://liangcang-material.alicdn.com/prod/upload/bfcda93125b145008122add2765a7b18.webp.jpg",
+   "cover": "http://liangcang-material.alicdn.com/prod/upload/574c92c5296a4467ab826533c30f65aa.webp.jpg",
    "premiere": "2023-03-01",
    "days_ago": 1394,
    "rank": 14,
